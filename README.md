@@ -5,7 +5,7 @@ A hands-on lab on one fictional hospital network, **Theme Hospital** (12 sites i
 | Day | Folder | What you do |
 |---|---|---|
 | 1 | `agentic_analytics_lab/` | Agentic Analytics context challenge: turn department handbooks into context (descriptions, Pages, certification, keys) until Genie One gives the right answers |
-| 2 | `genie_app_builder_lab/` | Genie App Builder: ask the data questions and for app ideas, then build apps on the same data |
+| 2 | `genie_app_builder_lab/` | Ask the data questions and for app ideas, then build a dashboard or Genie Agent for one persona, in plain English (the live event uses Genie App Builder, which Free Edition does not have) |
 
 ## Get started (10 minutes)
 
@@ -29,5 +29,6 @@ self_check/                   scoreboard (context coverage + answer key) and app
 
 - Everything runs on serverless compute and the Free Edition SQL warehouse; nothing to configure.
 - Free Edition has daily compute limits. The lab needs a small fraction of them.
-- Domains, Pages, governed tags, Genie One and Genie App Builder are Beta or Preview features and can change.
+- Domains, Pages, governed tags and Genie One are Beta or Preview features and can change.
+- Genie App Builder (App Spaces) is not available in Free Edition, so Day 2 builds dashboards and Genie Agents instead.
 - To start over: run `setup/setup_theme_hospital` with `reset = true`.

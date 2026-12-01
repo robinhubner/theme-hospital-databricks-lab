@@ -31,9 +31,9 @@
 # MAGIC Working alone? Ask Genie One the questions first, then add the context, then open a **new** Genie One chat
 # MAGIC and ask again. `solution.md` in each team folder has the reference context and the right answers.
 # MAGIC
-# MAGIC ## Day 2: Build apps with Genie App Builder
+# MAGIC ## Day 2: Build a business app on the data, without code
 # MAGIC
-# MAGIC Turn the same data into apps, in plain English and without code. Start by asking questions about the data and
+# MAGIC Turn the same data into a dashboard or a Genie Agent, in plain English and without code. Start by asking questions about the data and
 # MAGIC which apps would bring business value, then build one. Open the folder **`genie_app_builder_lab`** and its
 # MAGIC `README.md`.
 # MAGIC
@@ -45,7 +45,7 @@
 # MAGIC | Tables, descriptions, certification | left sidebar > **Catalog** > `theme_hospital` |
 # MAGIC | Domains and Pages | left sidebar > **Discover** > Theme Hospital |
 # MAGIC | SQL editor | left sidebar > **SQL Editor** |
-# MAGIC | Apps (Day 2) | apps switcher (grid icon, top right) > **Apps** |
+# MAGIC | Dashboards and Genie Agents (Day 2) | left sidebar > **Dashboards** or **Genie** |
 # MAGIC
 # MAGIC ## Check yourself (optional)
 # MAGIC
